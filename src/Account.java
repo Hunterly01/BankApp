@@ -4,9 +4,9 @@ public class Account {
     private String pin;
 
 
-    public Account(String firstName, String lastName, String pin, int balance) {
+    public Account(String firstName, String lastName, String pin, int amount, int accountNumber) {
          this.name = firstName + " " + lastName;
-         this.balance = balance;
+         this.balance = amount;
          this.pin = pin;
 
     }
@@ -42,5 +42,9 @@ public class Account {
     private void valid(int amount) {
         if (amount > balance) throw new ThiefExceptions("insufficient balance");
 
+    }
+
+    public String getName() {
+        return name;
     }
 }
